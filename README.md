@@ -14,8 +14,7 @@ PROJETPANVPARNV/
 ├── dist/
 │   └── NavigationRobotTheme2.jar       # Archive JAR exécutable
 ├── rapport/
-│   ├── Rapport_Theme2_Niveau3.pdf      # Rapport technique (format PDF)
-│   └── Rapport_Theme2_Niveau3.docx     # Rapport technique (format Word)
+│   └── Rapport_Theme2_Niveau3.pdf      # Rapport technique (format PDF)
 ├── src/
 │   ├── app/Main.java                   # Menu d'accueil (accès Niveau 1, 2, 3)
 │   ├── commun/StyleUI.java             # Thème pastel, composants arrondis et tracé grille
