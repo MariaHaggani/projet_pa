@@ -1,0 +1,10 @@
+# Ne garder sur GitHub que src/ (.java), rapport/, l'executable et README
+build/
+nbproject/
+build.xml
+manifest.mf
+*.class
+*.log
+.DS_Store
+Thumbs.db
+~$*
