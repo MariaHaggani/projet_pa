@@ -2,10 +2,7 @@ package niveau1;
 
 import java.util.*;
 
-/**
- * Niveau 1 - Les 3 algorithmes demandes : BFS, Dijkstra et A*.
- * Code simple, court et lisible avec des tableaux classiques.
- */
+
 public final class AlgoNV1 {
 
     // 4 directions : haut, bas, gauche, droite

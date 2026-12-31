@@ -3,7 +3,7 @@ package niveau1;
 import java.util.Random;
 
 /**
- * Niveau 1 - Grille 2D tres simple : 0 = case libre, 1 = obstacle.
+  0 = case libre, 1 = obstacle.
  */
 public class GrilleNV1 {
     public static final int LIGNES = 20;

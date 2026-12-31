@@ -16,10 +16,7 @@ import niveau2.AlgoNV2;
 
 /**
  * Niveau 3 - Interface simple, fluide et redimensionnable :
- * - En haut : barre de manipulation
- * - A droite : panneau de comparaison (Dijkstra / A* / BFS)
- * - Au centre : grille 20x20 + bandeau d'alerte si bloquee
- * - En bas : statut + pilules de performance
+
  */
 public class FenetreNiveau3 extends JFrame {
 
