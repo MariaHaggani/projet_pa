@@ -29,6 +29,7 @@ PROJETPANVPARNV/
 
 ## Exécution rapide
 
+- **Dans Apache NetBeans :** `File → Open Project...` → sélectionner `PROJETPANVPARNV`, puis appuyer sur **F6** (`Run`).
 - **Sous Windows (sans IDE) :** double-cliquer sur `NavigationRobot.exe` ou exécuter :
   ```powershell
   java -jar dist/NavigationRobotTheme2.jar
